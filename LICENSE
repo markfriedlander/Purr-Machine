@@ -1,0 +1,68 @@
+MIT License
+
+Copyright (c) 2026 Mark Friedlander
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+---
+
+WHAT THIS LICENCE DOES NOT COVER
+
+"The Software" above means the source code, the build configuration and the
+written documentation in this repository. It does not include the cat
+recordings or the pictures of the cats, and those are NOT licensed to you.
+
+Specifically excluded, and reserved in full:
+
+  Audio kitty purrs/Floozy.m4a
+  Audio kitty purrs/Floozy test.m4a
+  Audio kitty purrs/Nacho.m4a
+  Audio kitty purrs/No-No! 1.m4a
+  Audio kitty purrs/No-No! 2.m4a
+  Audio kitty purrs/No-No! 3.m4a
+  Purr Machine/Purr1.m4a
+  Purr Machine/Purr2.m4a
+  Purr Machine/Purr3.m4a
+  Images kitty avatars/  (all files)
+  Purr Machine/Purr Machine/face_floozy.png
+  Purr Machine/Purr Machine/face_nacho.png
+  Purr Machine/Purr Machine/face_nono.png
+
+These are recordings and photographs of three particular cats — Floozy,
+Nacho and No-No! — made by their people. They are not stock assets and they
+are not interchangeable. No permission is given to copy, redistribute,
+modify, or use them in any other work, whether or not that work is free.
+
+You are welcome to take the code, read it, learn from it, and build your own
+version with your own recordings. That is the point of publishing it.
+
+If you want to use these particular recordings for something, ask first:
+appsbymarkf@gmail.com
+
+---
+
+NOTE FOR THE REPOSITORY OWNER
+
+This carve-out is deliberately worded to reserve rights WITHOUT asserting who
+holds them. Two of the three cats were not Mark's, and the recordings were not
+made by one person alone. Nothing above claims sole ownership of them; it says
+only that they are not given away under the MIT grant. If the people involved
+later want a different arrangement — a Creative Commons licence on the audio,
+or a joint credit line — this file is the place to say so.
